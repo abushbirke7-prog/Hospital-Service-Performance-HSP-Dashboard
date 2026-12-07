@@ -1,0 +1,8 @@
+dash>=2.17,<4
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+scipy>=1.10
+ipython>=8.0
+gunicorn>=21.2
+openpyxl>=3.1
